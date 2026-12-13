@@ -15,7 +15,7 @@ cart mechanics
 - you cannot drop the cart with the intel drop item key
 - when you pick it up, you have 4 mins to put it back down on the track or die from the cart self detonating
 - when the cart explodes from time expiry, there is a big explosion but it only hurts the cart carrier. there is no splash damage, etc. also resets to the last checkpoint
-- if you use the dead ringer it will reset the cart to last checkpoint but you will survive as the spy. 
+- if you use the dead ringer it will reset the cart to last checkpoint but you will survive as the spy (cart will deal damage equal to your max hp on explosion, so by default that's 125 (before DR resistance))
 - uber does not protect you from the cart timer-expiry explosion, but you can uber someone with the cart on their back
 - you cannot disguise, cloak, take a teleporter, or use eureka effect teleport while you have the cart. but you can get ubercharged and use jumper weapons
 - under the effects of bonk, you cannot pick up or place the cart, but you can pick it up first, then bonk, and wait for bonk to finish to place the cart.
