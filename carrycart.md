@@ -8,7 +8,7 @@ if you capture a cool or interesting moment you can post a video clip to [#exper
 1. have Steam running
 3. install TF2 on Steam
 4. install [Source SDK Base 2013 Multiplayer](https://steamdb.info/app/243750/info/) on Steam (paste this into your browser: steam://install/243750) (or Tools section in the library, if that doesn't work)
-5. [download the mod.](https://cdn.discordapp.com/attachments/1263345589081341973/1582238563397799976/carrycart.zip?ex=6b2205fe&is=6b20b47e&hm=845220cf369d200fc7842030ea7585e068cc41110077d2362a040a4e14a987e9&) last updated Dec 15th. if you played before, download again and replace `carrycart\tf\bin\x64\client.dll` & `server.dll` (or if you're lazy just replace everything)
+5. [download the mod.](https://cdn.discordapp.com/attachments/1263345589081341973/1582238563397799976/carrycart.zip?ex=6b23577e&is=6b2205fe&hm=87133cecb188c435a0c5c386f190eb37b2da360a8214a07b4727fb59225dc926&) last updated Dec 15th. if you played before, download again and replace `carrycart\tf\bin\x64\client.dll` & `server.dll` (or if you're lazy just replace everything)
 6. extract the zip literally anywhere you want on your PC, ie the desktop
 7. run (double click) `####click_me_to_start_game####` to start the game (if your game is too zoomed in, you can use `small.bat` instead, then set the size manually in settings)
 8. from the server browser's internet tab join shounic's server (IP might be steam SDR but if not it's `193.243.190.25:27222`)
